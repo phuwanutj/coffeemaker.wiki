@@ -10,8 +10,8 @@
 | 8 | testAddInventoryWithInvalidMilkValue() | Test adding inventory when milk value is invalid. | 5 |
 | 9 | testAddInventoryWithInvalidSugarValue() | Test adding inventory when sugar value is invalid. | 5 |
 | 10 | testAddInventoryWithInvalidChocolateValue() | Test adding inventory when chocolate value is invalid. | 5 |
-| 11 | testCheckInventory() | Test if checkInventory return a correct value. | 6 |
+| 11 | testCheckInventory() | Test if the inventory has been update correctly after setting new inventory value. | 6 |
 | 12 | testMakeCoffeeWithValidInput() | Test purchase of beverage when the input is valid. | 7 |
 | 13 | testMakeCoffeeWithNoRecipe() |  Test purchase of beverage when there is no recipe. | 7 |
 | 14 | testMakeCoffeeWithNotEnoughInventory() | Test purchase of beverage when inventory is not enough. | 7 |
-| 15 | testMakeCoffeeWithInvalidPrice() | Test purchase of beverage when amount paid is negative or lower than the price. | 7 |
+| 15 | testMakeCoffeeWithInvalidPrice() | Test purchase of beverage when amount paid is negative. | 7 |
