@@ -14,4 +14,6 @@
 | 12 | testMakeCoffeeWithValidInput() | Test purchase of beverage when the input is valid. | 7 |
 | 13 | testMakeCoffeeWithNoRecipe() |  Test purchase of beverage when there is no recipe. | 7 |
 | 14 | testMakeCoffeeWithNotEnoughInventory() | Test purchase of beverage when inventory is not enough. | 7 |
-| 15 | testMakeCoffeeWithInvalidPrice() | Test purchase of beverage when amount paid is negative. | 7 |
+| 15 | testMakeCoffeeWithNegativePrice() | Test purchase of beverage when amount paid is negative. | 7 |
+| 16 | testCheckInventoryAfterPurchase() | Test if the inventory has been update correctly after purchase of beverage. | 6 |
+| 17 | testEditRecipeThatDoesNotExist() | Test editing a recipe that does not exist. | 4 |
