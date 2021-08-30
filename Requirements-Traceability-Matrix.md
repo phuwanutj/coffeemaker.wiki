@@ -1,7 +1,7 @@
 | ID | Description | Testcase ID | Status |
 | -- | ----------- | ----------- | ------ |
 | 2 | Add recipe | 1, 2 | 1-fail, 2-pass |
-| 3 | Delete recipe | 3, 4 | 3-pass, 4-fail |
+| 3 | Delete recipe | 3, 4 | 3-fail, 4-pass |
 | 4 | Edit recipe | 5 | 5-fail |
 | 5 | Add inventory | 6, 7, 8, 9, 10 | 6-fail, 7-pass, 8-pass, 9-fail, 10-pass |
 | 6 | Check inventory | 11 | 11-pass |
