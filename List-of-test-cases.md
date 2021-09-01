@@ -17,3 +17,11 @@
 | 15 | testMakeCoffeeWithNegativePrice() | Test purchase of beverage when amount paid is negative. | UC7 |
 | 16 | testCheckInventoryAfterPurchase() | Test if the inventory has been update correctly after purchase of beverage. | UC6 |
 | 17 | testEditRecipeThatDoesNotExist() | Test editing a recipe that does not exist. | UC4 |
+| 18 | testAddChocolateWithNegativeValue() | Test adding chocolate when the value is negative. | UC5 |
+| 19 | testAddChocolateWithAlphabetAsValue() | Test adding chocolate when the value is alphabet. | UC5 |
+| 20 | testAddCoffeeWithNegativeValue() | Test adding coffee when the value is negative. | UC5 |
+| 21 | testAddCoffeeWithAlphabetAsValue() | Test adding coffee when the value is alphabet. | UC5 |
+| 22 | testAddMilkWithNegativeValue() | Test adding milk when the value is negative. | UC5 |
+| 23 | testAddMilkWithAlphabetAsValue() | Test adding milk when the value is alphabet. | UC5 |
+| 24 | testAddSugarWithNegativeValue() | Test adding sugar when the value is negative. | UC5 |
+| 25 | testAddSugarWithAlphabetAsValue() | Test adding sugar when the value is alphabet. | UC5 |
