@@ -25,3 +25,7 @@
 | 23 | testAddMilkWithAlphabetAsValue() | Test adding milk when the value is alphabet. | UC5 |
 | 24 | testAddSugarWithNegativeValue() | Test adding sugar when the value is negative. | UC5 |
 | 25 | testAddSugarWithAlphabetAsValue() | Test adding sugar when the value is alphabet. | UC5 |
+| 26 | testMakeCoffeeWithNotEnoughCoffee() | Test purchase of beverage when coffee is not enough. | UC7 |
+| 27 | testMakeCoffeeWithNotEnoughMilk() | Test purchase of beverage when milk is not enough. | UC7 |
+| 28 | testMakeCoffeeWithNotEnoughSugar() | Test purchase of beverage when sugar is not enough. | UC7 |
+| 29 | testMakeCoffeeWithNotEnoughChocolate() | Test purchase of beverage when chocolate is not enough. | UC7 |
