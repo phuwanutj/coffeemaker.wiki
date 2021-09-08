@@ -30,5 +30,6 @@
 | 28 | testMakeCoffeeWithNotEnoughSugar() | Test purchase of beverage when sugar is not enough. | UC7 |
 | 29 | testMakeCoffeeWithNotEnoughChocolate() | Test purchase of beverage when chocolate is not enough. | UC7 |
 | 30 |  |  | UC7 |
-| 30 |  |  | UC7 |
-| 30 |  |  | UC7 |
+| 31 |  |  | UC7 |
+| 32 |  |  | UC7 |
+| 33 |  |  | UC7 |
