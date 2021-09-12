@@ -29,7 +29,7 @@
 | 27 | testMakeCoffeeWithNotEnoughMilk() | Test purchase of beverage when milk is not enough. | UC7 |
 | 28 | testMakeCoffeeWithNotEnoughSugar() | Test purchase of beverage when sugar is not enough. | UC7 |
 | 29 | testMakeCoffeeWithNotEnoughChocolate() | Test purchase of beverage when chocolate is not enough. | UC7 |
-| 30 | testMakeCoffeeWithValidRecipeUsingMock() | Test purchase of beverage with valid recipe. | UC7 |
-| 31 | testMakeCoffeeWithNotEnoughInventoryUsingMock() | Test purchase of beverage when the inventory is not enough. | UC7 |
-| 32 | testMakeCoffeeAndThenCheckTheInventoryUsingMock() | Test purchase of beverage and check if the inventory is updated correctly. | UC7 |
-| 33 | testMakeCoffeeWithNotEnoughMoneyUsingMock() | Test purchase of beverage when the money is not enough. | UC7 |
+| 30 | testMakeCoffeeWithValidRecipeUsingMock() | Test purchase of beverage with valid recipe and verify the number of invokes for each method. | UC7 |
+| 31 | testMakeCoffeeWithNotEnoughInventoryUsingMock() | Test purchase of beverage when the inventory is not enough and verify the number of invokes for each method. | UC7 |
+| 32 | testMakeCoffeeAndThenCheckTheInventoryUsingMock() | Test purchase of beverage, check if the inventory is updated correctly and verify the number of invokes for each method. | UC7 |
+| 33 | testMakeCoffeeWithNotEnoughMoneyUsingMock() | Test purchase of beverage when the money is not enough and verify the number of invokes for each method. | UC7 |
